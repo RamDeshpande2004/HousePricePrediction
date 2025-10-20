@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🏠 Smart House Price Predictor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="card">
+        <h1>🏡 Smart House Price Prediction</h1>
+        <p>Enter your property details below to estimate its price.</p>
+        <form id="predictForm" class="form-grid">
+          <div class="form-group">
+            <label>Area (sq ft)</label>
+            <input type="number" id="area" required />
+          </div>
+          <div class="form-group">
+            <label>Bedrooms</label>
+            <input type="number" id="bedrooms" required />
+          </div>
+          <div class="form-group">
+            <label>Bathrooms</label>
+            <input type="number" id="bathrooms" required />
+          </div>
+          <div class="form-group">
+            <label>Stories</label>
+            <input type="number" id="stories" required />
+          </div>
+
+          <div class="form-group">
+            <label>Main Road</label>
+            <select id="mainroad" required>
+              <option value="1">Yes</option>
+              <option value="0">No</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Guest Room</label>
+            <select id="guestroom" required>
+              <option value="1">Yes</option>
+              <option value="0">No</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Basement</label>
+            <select id="basement" required>
+              <option value="1">Yes</option>
+              <option value="0">No</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Hot Water Heating</label>
+            <select id="hotwaterheating" required>
+              <option value="1">Yes</option>
+              <option value="0">No</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Air Conditioning</label>
+            <select id="airconditioning" required>
+              <option value="1">Yes</option>
+              <option value="0">No</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Parking</label>
+            <input type="number" id="parking" required />
+          </div>
+
+          <div class="form-group">
+            <label>Preferred Area</label>
+            <select id="prefarea" required>
+              <option value="1">Yes</option>
+              <option value="0">No</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Furnishing Status</label>
+            <select id="furnishing" required>
+              <option value="furnished">Furnished</option>
+              <option value="semi-furnished">Semi-Furnished</option>
+              <option value="unfurnished">Unfurnished</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn">Predict Price</button>
+        </form>
+
+        <div id="result-card" class="result hidden">
+          <h3>💰 Estimated House Price</h3>
+          <p id="result"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
